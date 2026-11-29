@@ -41,14 +41,19 @@
     }
 
     .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
       font-weight: bold;
       letter-spacing: 1px;
     }
 
     .mark {
-      border: 3px solid #6b4b31;
-      padding: 2px 5px;
-      color: #6b4b31;
+      height: 36px;
+      width: 36px;
+      object-fit: contain;
+      border-radius: 4px;
+      display: block;
     }
 
     .btn {
@@ -359,7 +364,7 @@
 
 <body>
   <header class="wrap">
-    <a class="logo" href="index.html"><span class="mark">KA</span> UD KARYA ABADI</a>
+    <a class="logo" href="index.html"><img class="mark" src="images/logo.png" alt="Logo UD Karya Abadi"> UD KARYA ABADI</a>
     <nav>
       <a href="index.html">Beranda</a>
       <a href="tentang-kami.html">Tentang Kami</a>
