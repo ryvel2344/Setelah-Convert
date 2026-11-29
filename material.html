@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Material | UD Karya Abadi</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font: 14px/1.6 Arial, sans-serif;
+      color: #29251f;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .wrap {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding: 20px 0;
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+      font-size: 12px;
+    }
+
+    .logo {
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    .mark {
+      border: 3px solid #6b4b31;
+      padding: 2px 5px;
+      color: #6b4b31;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #b58a2d;
+      color: white;
+      padding: 10px 18px;
+      font-size: 12px;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 320px;
+      display: flex;
+      align-items: center;
+      background: #eee;
+    }
+
+    .hero>img,
+    .banner>img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero .wrap,
+    .banner>div {
+      position: relative;
+    }
+
+    .hero-card {
+      margin-left: auto;
+      max-width: 540px;
+      background: #fff3e2;
+      padding: 30px;
+    }
+
+    .hero h1 {
+      font-size: 34px;
+      line-height: 1.2;
+    }
+
+    .section {
+      padding: 55px 0;
+    }
+
+    .soft {
+      background: #fbf5ef;
+    }
+
+    .center {
+      text-align: center;
+    }
+
+    .sub {
+      max-width: 650px;
+      text-align: center;
+      margin: 0 auto 30px;
+      color: #746f68;
+    }
+
+    .grid {
+      display: grid;
+      gap: 20px;
+    }
+
+    .g2 {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .g3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .g4 {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .photo {
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      background: #eee;
+    }
+
+    .wide {
+      aspect-ratio: 16/9;
+    }
+
+    .card {
+      border: 1px solid #e8e0d8;
+      background: white;
+      overflow: hidden;
+      border-radius: 5px;
+    }
+
+    .info {
+      padding: 12px;
+    }
+
+    .info p {
+      color: #746f68;
+      font-size: 12px;
+      margin: 4px 0;
+    }
+
+    .split,
+    .detail,
+    .formgrid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .stats {
+      display: flex;
+      gap: 35px;
+    }
+
+    .stats strong {
+      display: block;
+      font-size: 23px;
+      color: #80602f;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .step {
+      padding: 16px;
+      background: white;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      padding: 16px 0;
+      background: #fbf5ef;
+    }
+
+    .pagination {
+      text-align: center;
+      padding: 25px;
+    }
+
+    .pagination a {
+      padding: 9px 15px;
+      background: #f6eee5;
+      margin: 5px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    td,
+    th {
+      text-align: left;
+      padding: 13px;
+      border-bottom: 1px solid #e8e0d8;
+    }
+
+    th {
+      background: #f6eee5;
+    }
+
+    .banner {
+      height: 180px;
+      position: relative;
+      display: grid;
+      place-items: center;
+    }
+
+    .banner h1,
+    .banner p {
+      position: relative;
+      color: white;
+      text-shadow: 0 1px 5px #555;
+    }
+
+    .thumbs {
+      display: grid;
+      grid-template-columns: 65px 1fr;
+      gap: 12px;
+    }
+
+    .thumbs .small {
+      display: grid;
+      gap: 8px;
+    }
+
+    .thumbs .small img {
+      aspect-ratio: 1;
+    }
+
+    .contact-form label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ddd;
+      margin-bottom: 12px;
+      font: inherit;
+    }
+
+    .contact-form textarea {
+      min-height: 100px;
+    }
+
+    details {
+      background: white;
+      border: 1px solid #e8e0d8;
+      padding: 15px;
+      margin: 10px 0;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    footer {
+      padding: 35px 0 18px;
+      border-top: 1px solid #e8e0d8;
+    }
+
+    .foot {
+      display: grid;
+      grid-template-columns: 1.3fr .8fr 1fr 1.2fr;
+      gap: 24px;
+      font-size: 11px;
+    }
+
+    .foot p {
+      color: #746f68;
+    }
+
+    .copy {
+      border-top: 1px solid #e8e0d8;
+      margin-top: 22px;
+      padding-top: 14px;
+      font-size: 10px;
+      color: #746f68;
+    }
+
+    @media (max-width: 760px) {
+      header {
+        flex-wrap: wrap;
+      }
+
+      nav {
+        order: 3;
+        width: 100%;
+        overflow: auto;
+      }
+
+      .g4,
+      .features {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .g3 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .split,
+      .detail,
+      .formgrid {
+        grid-template-columns: 1fr;
+      }
+
+      .foot {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero h1 {
+        font-size: 27px;
+      }
+    }
+
+    @media (max-width: 480px) {
+
+      .g3,
+      .g2,
+      .steps {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="wrap">
+    <a class="logo" href="index.html"><span class="mark">KA</span> UD KARYA ABADI</a>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="tentang-kami.html">Tentang Kami</a>
+      <a href="produk.html">Produk</a>
+      <a href="material.html">Material</a>
+      <a href="kontak.html">Kontak</a>
+    </nav>
+    <a class="btn" href="https://wa.me/6281234567890">WhatsApp</a>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="wrap split">
+        <div>
+          <h1>Pilihan Material dan Harga</h1>
+          <p>UD Karya Abadi menyediakan beberapa pilihan bahan yang dapat disesuaikan dengan kebutuhan furniture. Harga dapat berbeda sesuai ukuran, model, dan kebutuhan pengerjaan.</p>
+          <a class="btn" href="#harga">Lihat Kisaran Harga</a>
+          <a class="btn" href="https://wa.me/6281234567890">Konsultasi via WhatsApp</a>
+        </div>
+        <img class="photo wide" src="images/material-banner.jpg" alt="Material">
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="wrap">
+        <h2>Pilihan Bahan</h2>
+        <p>Berikut adalah pilihan material yang digunakan UD Karya Abadi.</p>
+        <div class="grid g3">
+          <article class="card">
+            <img class="photo" src="images/material-jati-super.jpg" alt="Jati Super">
+            <div class="info">
+              <b>Jati Super</b>
+              <p>Kayu kualitas premium dengan serat padat dan ketahanan luar biasa terhadap cuaca dan rayap.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="photo" src="images/material-jati-lokal.jpg" alt="Jati Lokal">
+            <div class="info">
+              <b>Jati Lokal</b>
+              <p>Alternatif kayu jati dengan harga lebih terjangkau, tetap kuat dan memiliki serat alami.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img class="photo" src="images/material-kayu-rimba.jpg" alt="Kayu Rimba">
+            <div class="info">
+              <b>Kayu Rimba</b>
+              <p>Bahan ekonomis yang kokoh dan ringan, cocok untuk furniture indoor.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="harga">
+      <div class="wrap">
+        <h2>KISARAN HARGA BERDASARKAN PRODUK &amp; MATERIAL</h2>
+        <p>Harga dapat berbeda sesuai model, ukuran, dan kebutuhan furniture custom.</p>
+        <table>
+          <tr>
+            <th>Product Type</th>
+            <th>Size</th>
+            <th>Jati Super</th>
+            <th>Jati Lokal</th>
+            <th>Kayu Rimba</th>
+          </tr>
+          <tr>
+            <td>Meja Kayu</td>
+            <td>120 x 60 x 75 cm</td>
+            <td>Rp 2.500.000</td>
+            <td>Rp 2.000.000</td>
+            <td>Rp 1.500.000</td>
+          </tr>
+          <tr>
+            <td>Almari</td>
+            <td>120 x 50 x 200 cm</td>
+            <td>Rp 5.000.000</td>
+            <td>Rp 4.000.000</td>
+            <td>Rp 2.200.000</td>
+          </tr>
+          <tr>
+            <td>Daun Pintu</td>
+            <td>80 x 210 cm</td>
+            <td>Rp 2.500.000</td>
+            <td>Rp 1.000.000</td>
+            <td>Rp 1.100.000</td>
+          </tr>
+          <tr>
+            <td>Kusen</td>
+            <td>Per Meter</td>
+            <td>Rp 500.000</td>
+            <td>Rp 300.000</td>
+            <td>Rp 100.000</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="wrap">
+        <h2>PENYESUAIAN FURNITURE</h2>
+        <p>Ukuran dan model dapat dikonsultasikan sesuai kebutuhan pelanggan. Konsultasikan kebutuhan furniture, pilihan bahan, ukuran, dan kisaran harga dengan UD Karya Abadi.</p>
+        <a class="btn" href="https://wa.me/6281234567890">Konsultasi via WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <b>UD KARYA ABADI</b>
+          <p>Furniture homemade dan custom dari pengrajin lokal untuk kebutuhan rumah serta ruang usaha.</p>
+        </div>
+        <div>
+          <b>Produk</b>
+          <p>Semua Produk<br>Pintu<br>Meja<br>Almari</p>
+        </div>
+        <div>
+          <b>Kontak</b>
+          <p>WhatsApp: +62 812 3456 7890<br>halo@karyaabadi.id<br>Senin–Sabtu, 08.00–17.00</p>
+        </div>
+        <div>
+          <b>Workshop</b>
+          <p>Dusun Partelon RT 01/RW 01, Desa Silo, Kec. Silo, Jember, Jawa Timur.</p>
+        </div>
+      </div>
+      <div class="copy">© 2026 Karya Abadi. Seluruh hak cipta dilindungi.</div>
+    </div>
+  </footer>
+</body>
+
+</html>
