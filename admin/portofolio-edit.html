@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Edit Portofolio | Admin UD Karya Abadi</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="mark">KA</span>
+        <b>KARYA ABADI</b>
+        <small>ADMIN</small>
+      </div>
+      <nav class="menu">
+        <a href="dashboard.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Dashboard <span class="caret">&#9654;</span></a>
+        <a href="produk.html"><svg viewBox="0 0 24 24"><path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3"/><path d="M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v5H3z"/></svg> Produk <span class="caret">&#9654;</span></a>
+        <a href="material.html"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg> Material <span class="caret">&#9654;</span></a>
+        <a href="portofolio.html" class="active"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M7 6V4h10v2"/><circle cx="9" cy="12" r="1.5"/><path d="M21 17l-5-4-6 5"/></svg> Portofolio <span class="caret">&#9654;</span></a>
+        <a href="../index.html" target="_blank"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M12 17v-5m0 0l-2 2m2-2l2 2"/></svg> Website <span class="caret">&#9654;</span></a>
+        <hr>
+        <a href="login.html"><svg viewBox="0 0 24 24"><path d="M9 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4"/><path d="M16 8l4 4-4 4M20 12H9"/></svg> Logout <span class="caret">&#9654;</span></a>
+      </nav>
+    </aside>
+
+    <div class="main">
+      <main class="content">
+        <div class="page-head">
+          <h1>Edit Portofolio</h1>
+        </div>
+
+        <form class="form-card" data-next="portofolio.html">
+          <div class="form-grid">
+            <div class="field">
+              <label style="font-size:13px">Foto Portofolio</label>
+              <img id="prevPorto" src="../images/galeri-1.jpg" alt="Foto portofolio" style="width:100%;height:260px;object-fit:cover;border-radius:8px;display:block">
+              <label class="btn" style="width:100%;justify-content:center;margin-top:30px;cursor:pointer">
+                Ganti Foto
+                <input type="file" accept="image/png,image/jpeg" data-preview="#prevPorto" style="display:none">
+              </label>
+            </div>
+            <div>
+              <div class="field" style="margin-bottom:18px">
+                <label for="judul" style="font-size:13px">Judul Portofolio</label>
+                <input id="judul" type="text" value="Meja Makan Ukuran Panjang" required>
+              </div>
+              <div class="field" style="margin-bottom:18px">
+                <label for="kat" style="font-size:13px">Kategori</label>
+                <input id="kat" type="text" value="Meja Makan" required>
+              </div>
+              <div class="field" style="margin-bottom:18px">
+                <label for="desk" style="font-size:13px">Deskripsi</label>
+                <textarea id="desk" style="min-height:150px">Meja makan panjang dengan material kayu solid yang kuat dan elegan, ideal untuk keluarga besar.</textarea>
+              </div>
+              <div class="field">
+                <label style="font-size:13px">Status Tampilan</label>
+                <div class="switch-row">
+                  <label class="switch"><input type="checkbox" checked><span class="slider"></span></label>
+                  <span>Tampilkan di website</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="form-actions">
+            <a class="btn outline" href="portofolio.html">Batal</a>
+            <button class="btn" type="submit">Simpan Perubahan</button>
+          </div>
+        </form>
+      </main>
+      <footer class="page-footer">UD KARYA ABADI</footer>
+    </div>
+  </div>
+  <script src="js/admin.js"></script>
+</body>
+
+</html>

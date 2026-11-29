@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard | Admin UD Karya Abadi</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="mark">KA</span>
+        <b>KARYA ABADI</b>
+        <small>ADMIN</small>
+      </div>
+      <nav class="menu">
+        <a href="dashboard.html" class="active"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Dashboard <span class="caret">&#9654;</span></a>
+        <a href="produk.html"><svg viewBox="0 0 24 24"><path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3"/><path d="M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v5H3z"/></svg> Produk <span class="caret">&#9654;</span></a>
+        <a href="material.html"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg> Material <span class="caret">&#9654;</span></a>
+        <a href="portofolio.html"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M7 6V4h10v2"/><circle cx="9" cy="12" r="1.5"/><path d="M21 17l-5-4-6 5"/></svg> Portofolio <span class="caret">&#9654;</span></a>
+        <a href="../index.html" target="_blank"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M12 17v-5m0 0l-2 2m2-2l2 2"/></svg> Website <span class="caret">&#9654;</span></a>
+        <hr>
+        <a href="login.html"><svg viewBox="0 0 24 24"><path d="M9 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4"/><path d="M16 8l4 4-4 4M20 12H9"/></svg> Logout <span class="caret">&#9654;</span></a>
+      </nav>
+    </aside>
+
+    <div class="main">
+      <main class="content">
+        <div class="page-head">
+          <div>
+            <h1>Selamat Datang, Owner</h1>
+            <p>Selamat pagi, silakan lihat informasi hari ini</p>
+          </div>
+          <div class="date-chip"><span><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg></span> <em style="font-style:normal" data-today></em></div>
+        </div>
+
+        <h2 style="font-size:20px;margin-bottom:14px">Kelola Konten Website</h2>
+        <div class="cards">
+          <a class="panel" href="produk.html">
+            <h3><svg viewBox="0 0 24 24"><path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3"/><path d="M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v5H3z"/></svg> Produk <span class="go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></h3>
+            <p>Kelola produk, foto, detail, dan harga yang tampil di website.</p>
+            <p class="note">Nama, kategori, deskripsi, ukuran/spesifikasi dan foto produk.</p>
+          </a>
+          <a class="panel" href="material.html">
+            <h3><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg> Material <span class="go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></h3>
+            <p>Kelola pilihan material yang tersedia.</p>
+            <p class="note">Jati Super, Jati Lokal, Kayu Rimba. Kelola nama, deskripsi, dan foto.</p>
+          </a>
+          <a class="panel" href="portofolio.html">
+            <h3><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M7 6V4h10v2"/><circle cx="9" cy="12" r="1.5"/><path d="M21 17l-5-4-6 5"/></svg> Portofolio <span class="go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></h3>
+            <p>Kelola hasil pengerjaan yang ditampilkan.</p>
+            <p class="note">Foto, judul, kategori, deskripsi, dan status tampil di website.</p>
+          </a>
+        </div>
+
+        <div class="cards">
+          <div class="panel stat">
+            <span>Total Produk</span>
+            <p><strong>4</strong>produk yang ditampilkan</p>
+          </div>
+          <div class="panel stat">
+            <span>Total Material</span>
+            <p><strong>3</strong>material yang tersedia</p>
+          </div>
+          <div class="panel stat">
+            <span>Total Portofolio</span>
+            <p><strong>5</strong>hasil portofolio ditampilkan</p>
+          </div>
+        </div>
+
+        <div class="dash-bottom">
+          <div>
+            <h2 style="font-size:20px;margin-bottom:14px">Aktivitas Terakhir</h2>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Waktu</th>
+                    <th>Aktivitas</th>
+                    <th>Jenis</th>
+                    <th>Admin</th>
+                  </tr>
+                </thead>
+                <tbody>
+              <tr>
+                <td><b>17 Aug 2026, 09:00</b></td>
+                <td>Edit data Produk</td>
+                <td>Produk</td>
+                <td><b>admin</b></td>
+              </tr>
+              <tr>
+                <td><b>17 Aug 2026, 09:00</b></td>
+                <td>Edit material</td>
+                <td>Material</td>
+                <td><b>admin</b></td>
+              </tr>
+              <tr>
+                <td><b>17 Aug 2026, 09:00</b></td>
+                <td>Menambahkan Portofolio</td>
+                <td>Portofolio</td>
+                <td><b>admin</b></td>
+              </tr>
+              <tr>
+                <td><b>17 Aug 2026, 09:00</b></td>
+                <td>Edit deskripsi material</td>
+                <td>Material</td>
+                <td><b>admin</b></td>
+              </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="panel photo-box">
+            <h3>Foto</h3>
+            <p>Foto</p>
+            <p class="note">Perbarui informasi harga yang tampil di website. Bukan pencatatan keuangan atau pembayaran.</p>
+          </div>
+        </div>
+      </main>
+      <footer class="page-footer">UD KARYA ABADI</footer>
+    </div>
+  </div>
+  <script src="js/admin.js"></script>
+</body>
+
+</html>

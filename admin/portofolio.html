@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portofolio | Admin UD Karya Abadi</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="mark">KA</span>
+        <b>KARYA ABADI</b>
+        <small>ADMIN</small>
+      </div>
+      <nav class="menu">
+        <a href="dashboard.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Dashboard <span class="caret">&#9654;</span></a>
+        <a href="produk.html"><svg viewBox="0 0 24 24"><path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3"/><path d="M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v5H3z"/></svg> Produk <span class="caret">&#9654;</span></a>
+        <a href="material.html"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg> Material <span class="caret">&#9654;</span></a>
+        <a href="portofolio.html" class="active"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M7 6V4h10v2"/><circle cx="9" cy="12" r="1.5"/><path d="M21 17l-5-4-6 5"/></svg> Portofolio <span class="caret">&#9654;</span></a>
+        <a href="../index.html" target="_blank"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M12 17v-5m0 0l-2 2m2-2l2 2"/></svg> Website <span class="caret">&#9654;</span></a>
+        <hr>
+        <a href="login.html"><svg viewBox="0 0 24 24"><path d="M9 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4"/><path d="M16 8l4 4-4 4M20 12H9"/></svg> Logout <span class="caret">&#9654;</span></a>
+      </nav>
+    </aside>
+
+    <div class="main">
+      <main class="content">
+        <div class="page-head">
+          <h1>Kelola Portofolio</h1>
+          <a class="btn gold" href="portofolio-edit.html">Tambah Portofolio <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></a>
+        </div>
+
+        <div class="toolbar">
+          <input type="search" placeholder="Cari portofolio..." data-search="#tabelPorto">
+          <select>
+            <option>Semua Kategori</option>
+            <option>Meja Makan</option>
+            <option>Almari</option>
+            <option>Pintu</option>
+          </select>
+        </div>
+
+        <div class="table-wrap">
+          <table id="tabelPorto">
+            <thead>
+              <tr>
+                <th>Foto</th>
+                <th>Judul/Deskripsi</th>
+                <th>Kategori</th>
+                <th>Status</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><img class="thumb" src="../images/galeri-1.jpg" alt="Portofolio 1" style="width:90px;height:84px"></td>
+                <td><b>Meja Makan Ukuran Panjang</b><br>Meja makan panjang dengan material kayu solid yang kuat dan elegan, ideal untuk keluarga besar.</td>
+                <td><span class="tag">Meja Makan</span></td>
+                <td><div class="switch-row"><label class="switch"><input type="checkbox" checked><span class="slider"></span></label><span class="status-text">Tampil</span></div></td>
+                <td><div class="actions"><a class="icon-btn" href="portofolio-edit.html" title="Edit"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></a><button class="icon-btn danger" type="button" title="Hapus" data-delete><svg viewBox="0 0 24 24"><path d="M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13"/></svg></button></div></td>
+              </tr>
+              <tr>
+                <td><img class="thumb" src="../images/galeri-2.jpg" alt="Portofolio 2" style="width:90px;height:84px"></td>
+                <td><b>Meja Makan Ukuran Panjang</b><br>Meja makan panjang dengan material kayu solid yang kuat dan elegan, ideal untuk keluarga besar.</td>
+                <td><span class="tag">Meja Makan</span></td>
+                <td><div class="switch-row"><label class="switch"><input type="checkbox" checked><span class="slider"></span></label><span class="status-text">Tampil</span></div></td>
+                <td><div class="actions"><a class="icon-btn" href="portofolio-edit.html" title="Edit"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></a><button class="icon-btn danger" type="button" title="Hapus" data-delete><svg viewBox="0 0 24 24"><path d="M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13"/></svg></button></div></td>
+              </tr>
+              <tr>
+                <td><img class="thumb" src="../images/galeri-3.jpg" alt="Portofolio 3" style="width:90px;height:84px"></td>
+                <td><b>Meja Makan Ukuran Panjang</b><br>Meja makan panjang dengan material kayu solid yang kuat dan elegan, ideal untuk keluarga besar.</td>
+                <td><span class="tag">Meja Makan</span></td>
+                <td><div class="switch-row"><label class="switch"><input type="checkbox" checked><span class="slider"></span></label><span class="status-text">Tampil</span></div></td>
+                <td><div class="actions"><a class="icon-btn" href="portofolio-edit.html" title="Edit"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></a><button class="icon-btn danger" type="button" title="Hapus" data-delete><svg viewBox="0 0 24 24"><path d="M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13"/></svg></button></div></td>
+              </tr>
+              <tr>
+                <td><img class="thumb" src="../images/galeri-4.jpg" alt="Portofolio 4" style="width:90px;height:84px"></td>
+                <td><b>Meja Makan Ukuran Panjang</b><br>Meja makan panjang dengan material kayu solid yang kuat dan elegan, ideal untuk keluarga besar.</td>
+                <td><span class="tag">Meja Makan</span></td>
+                <td><div class="switch-row"><label class="switch"><input type="checkbox" checked><span class="slider"></span></label><span class="status-text">Tampil</span></div></td>
+                <td><div class="actions"><a class="icon-btn" href="portofolio-edit.html" title="Edit"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></a><button class="icon-btn danger" type="button" title="Hapus" data-delete><svg viewBox="0 0 24 24"><path d="M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13"/></svg></button></div></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+      <footer class="page-footer">UD KARYA ABADI</footer>
+    </div>
+  </div>
+  <script src="js/admin.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Edit Material | Admin UD Karya Abadi</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="mark">KA</span>
+        <b>KARYA ABADI</b>
+        <small>ADMIN</small>
+      </div>
+      <nav class="menu">
+        <a href="dashboard.html"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg> Dashboard <span class="caret">&#9654;</span></a>
+        <a href="produk.html"><svg viewBox="0 0 24 24"><path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3"/><path d="M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v5H3z"/></svg> Produk <span class="caret">&#9654;</span></a>
+        <a href="material.html" class="active"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg> Material <span class="caret">&#9654;</span></a>
+        <a href="portofolio.html"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M7 6V4h10v2"/><circle cx="9" cy="12" r="1.5"/><path d="M21 17l-5-4-6 5"/></svg> Portofolio <span class="caret">&#9654;</span></a>
+        <a href="../index.html" target="_blank"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M12 17v-5m0 0l-2 2m2-2l2 2"/></svg> Website <span class="caret">&#9654;</span></a>
+        <hr>
+        <a href="login.html"><svg viewBox="0 0 24 24"><path d="M9 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4"/><path d="M16 8l4 4-4 4M20 12H9"/></svg> Logout <span class="caret">&#9654;</span></a>
+      </nav>
+    </aside>
+
+    <div class="main">
+      <main class="content">
+        <div class="page-head">
+          <div>
+            <h1 style="font-size:26px"><a href="material.html" title="Kembali" style="vertical-align:middle"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a> Edit Material</h1>
+            <p>Atur material yang ditampilkan pada halaman katalog.</p>
+          </div>
+        </div>
+
+        <form class="form-card" data-next="material.html">
+          <div class="field peach" style="margin-bottom:22px">
+            <label for="nm">Nama Material</label>
+            <input id="nm" type="text" value="Kayu Jati" required>
+          </div>
+          <div class="field peach" style="margin-bottom:22px">
+            <label for="dm">Deskripsi Material</label>
+            <textarea id="dm" maxlength="500" style="min-height:100px">Kayu jati premium dengan serat padat dan ketahanan luar biasa terhadap cuaca dan rayap.</textarea>
+            <span class="hint" id="count">87/500</span>
+          </div>
+          <div class="field">
+            <label>Foto Material</label>
+            <label class="dropzone peach">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.5"/><path d="M21 16l-5-4-8 7"/></svg>
+              <span class="btn outline" style="padding:6px 14px;font-size:12px">Ubah Foto</span>
+              <small>Format JPG, PNG. Maks. 2MB</small>
+              <img class="preview" id="prevMat" alt="Pratinjau foto" style="display:none">
+              <input type="file" accept="image/png,image/jpeg" data-preview="#prevMat">
+            </label>
+          </div>
+          <div class="form-actions">
+            <a class="btn outline" href="material.html">Batal</a>
+            <button class="btn" type="submit">Simpan Material</button>
+          </div>
+        </form>
+        <script>
+          var dm = document.getElementById('dm');
+          var count = document.getElementById('count');
+          dm.addEventListener('input', function () {
+            count.textContent = dm.value.length + '/500';
+          });
+        </script>
+      </main>
+      <footer class="page-footer">UD KARYA ABADI</footer>
+    </div>
+  </div>
+  <script src="js/admin.js"></script>
+</body>
+
+</html>

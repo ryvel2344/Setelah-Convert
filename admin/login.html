@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Login Admin | UD Karya Abadi</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+  <div class="login">
+    <div class="login-photo" role="img" aria-label="Pengrajin UD Karya Abadi"></div>
+    <div class="login-box">
+      <div class="brand-line">UD KARYA ABADI</div>
+      <h1>Login Admin</h1>
+      <p class="lead">Masuk untuk mengelola informasi website UD Karya Abadi.</p>
+      <form id="loginForm">
+        <label for="username">Username</label>
+        <div class="input-wrap">
+          <input id="username" type="text" placeholder="Masukkan username" required>
+        </div>
+        <label for="password">Password</label>
+        <div class="input-wrap">
+          <input id="password" type="password" placeholder="Masukkan password" required>
+          <button type="button" id="togglePw" aria-label="Tampilkan password"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+        </div>
+        <button class="btn" type="submit">Masuk</button>
+      </form>
+      <p class="small">Halaman khusus admin</p>
+    </div>
+  </div>
+  <script src="js/admin.js"></script>
+</body>
+
+</html>
